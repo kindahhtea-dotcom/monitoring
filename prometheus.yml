@@ -11,3 +11,4 @@ scrape_configs:
     static_configs:
       - targets: ['node_exporter:9100']
 
+# CI/CD test
