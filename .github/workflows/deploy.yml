@@ -25,5 +25,5 @@ jobs:
         echo "Downloading promtool for validating cfg. . ."
         wget -q https://github.com/prometheus/prometheus/releases/download/v2.45.0/prometheus-2.45.0.linux-amd64.tar.gz
         tar xvf prometheus-2.45.0.linux-amd64.tar.gz
-        echo "launching validating process of prometheus.yml"
+        echo "launching validating process of prometheus.yml. . ."
         ./prometheus-2.45.0.linux-amd64/promtool check config prometheus.yml
